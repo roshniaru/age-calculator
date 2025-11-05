@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <div id="title">
+    <h1>Age Calculator</h1>
+  </div>
+<div class="box">
+  <div id="birthyear">
+    <label>Date of birth :</label>
+    <input type="date" class="i1" id="dob">
+  </div>
+
+  <div id="date">
+    <label>Age at the date of :</label>
+    <input type="date" class="i1" id="ageDate">
+    <button id="todaybtn">Today</button>
+  </div>
+
+  <div>
+    <button id="Calculatebtn">Calculate age</button>
+    <button id="resetbtn">Reset</button>
+  </div>
+
+  <p id="result"></p>
+  </div>
+ <hr>
+
+ <div class="title1">
+    <h1>Temperature convertor</h1>
+ </div>
+ 
+<div class="temp">
+  <label for="tempInput">Enter Temperature:</label>
+  <input type="number" id="tempInput" placeholder="Enter value"><br>
+
+  <label for="fromUnit">From:</label>
+  <select id="fromUnit">
+    <option value="C">Celsius (°C)</option>
+    <option value="F">Fahrenheit (°F)</option>
+    <option value="K">Kelvin (K)</option>
+  </select><br>
+
+  <label for="toUnit">To:</label>
+  <select id="toUnit">
+    <option value="C">Celsius (°C)</option>
+    <option value="F">Fahrenheit (°F)</option>
+    <option value="K">Kelvin (K)</option>
+  </select><br>
+
+  <button id="convertBtn">Convert</button><br>
+  <button id="clearBtn">Clear</button><br>
+
+  <p id="tempResult"></p>
+</div>
+
+</body>
+</html>
+

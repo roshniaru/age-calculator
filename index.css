@@ -1,0 +1,132 @@
+#title {
+  margin-left: 750px;
+  border: 2px solid whitesmoke;
+  border-radius: 5px;
+  box-shadow: 5px 5px 12px rgb(154, 121, 95);
+  width: fit-content;
+  margin-bottom: 20px;
+}
+.box
+{
+       border: 2px solid white;
+    box-shadow: 5px 5px 12px rgb(242, 176, 249);
+}
+
+#birthyear {
+  margin-top: 50px;
+  margin-left: 500px;
+  font-size: 3em;
+}
+
+.i1 {
+  padding: 10px;
+  font-size: 1em;
+}
+
+#date {
+ margin-top: -10px;
+  margin-left: 500px;
+  font-size: 3em;
+}
+
+#Calculatebtn {
+  padding: 10px;
+  font-size: 2em;
+  margin-left: 600px;
+  background-color: rgb(243, 223, 249);
+  border-radius: 10px;
+}
+
+#resetbtn {
+  padding: 10px;
+  font-size: 2em;
+  margin-left: 100px;
+  margin-top: 10px;
+ 
+  background-color: rgb(243, 223, 249);
+  border-radius: 10px;
+}
+
+#Calculatebtn:hover,
+#resetbtn:hover {
+  background-color: rgb(222, 117, 254);
+}
+
+#todaybtn {
+  padding: 5px;
+  font-size: 1em;
+  margin-left: 80px;
+  margin-top: 100px;
+  border-radius: 10px;
+}
+
+#todaybtn:hover {
+  background-color: white;
+}
+
+#result {
+  text-align: center;
+  font-size: 2em;
+  margin-top: 50px;
+}
+
+.title1
+{
+    margin-left: 700px;
+  border: 2px solid whitesmoke;
+  border-radius: 5px;
+  box-shadow: 5px 5px 12px rgb(154, 121, 95);
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+.temp{
+    padding: 50px;
+    font-size: 2em;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    align-items: center;
+    margin-left: 600px;
+    border: 2px solid white;
+    box-shadow: 5px 5px 12px rgb(242, 176, 249);
+  
+    
+}
+
+#tempInput
+{
+    padding: 10px;
+     font-size: 1em;
+}
+
+#fromUnit
+{
+    padding: 10px;
+     font-size: 1em;
+}
+#toUnit
+{
+    padding: 10px;
+     font-size: 1em;
+}
+#convertBtn{
+    padding: 10px;
+    font-size: 1em;
+    background-color: rgb(243, 223, 249);
+}
+
+#clearBtn{
+    padding: 10px;
+    font-size: 1em;
+    background-color: rgb(243, 223, 249);
+    
+}
+
+#convertBtn:hover {
+  background-color: rgb(222, 117, 254);
+}
+
+#clearBtn:hover {
+  background-color: rgb(222, 117, 254);
+}
