@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   
   todayBtn.addEventListener("click", () => {
-    const today = new Date().toISOString();
+    const today = new Date().toISOString().split("T")[0];
     ageDate.value = today;
   });
 
